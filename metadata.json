@@ -1,0 +1,7 @@
+{
+  "name": "Sistem Pelaporan OPR SK Merpati Jepang",
+  "description": "Aplikasi penjanaan laporan satu muka surat (One Page Report) yang profesional untuk SK Merpati Jepang dengan fungsi muat naik gambar dan cetakan PDF.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
